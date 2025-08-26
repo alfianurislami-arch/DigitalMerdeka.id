@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Merdeka VIP — Daftar Sekarang</title>
+  <meta name="description" content="Landing page pendaftaran Digital Merdeka VIP: sinyal premium, modul & e-book, dan full edukasi + bimbingan.">
+  <style>
+    :root{
+      --bg:#0f1226;
+      --card:#14183a;
+      --muted:#aab1d1;
+      --fg:#e9edff;
+      --accent:#5eead4;
+      --accent2:#60a5fa;
+      --danger:#fca5a5;
+      --ok:#86efac;
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 1200px at 80% -100px, rgba(96,165,250,.25), transparent 60%), radial-gradient(900px 900px at -200px 20%, rgba(94,234,212,.25), transparent 50%), var(--bg); color:var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg, var(--accent), var(--accent2));display:grid;place-items:center;box-shadow:var(--shadow)}
+    .logo svg{filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+    .brand h1{font-size:18px;margin:0;letter-spacing:.3px}
+    .cta-top{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;gap:10px;align-items:center;padding:12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);backdrop-filter: blur(6px); transition:.2s; font-weight:600}
+    .btn:hover{transform:translateY(-1px); box-shadow:0 6px 18px rgba(0,0,0,.25)}
+    .btn-primary{background:linear-gradient(135deg, var(--accent), var(--accent2)); color:#0b1020; border:none}
+    .hero{padding:48px 0 24px;display:grid;gap:18px}
+    .hero h2{font-size:36px;line-height:1.2;margin:0}
+    .hero p{color:var(--muted);margin:0;font-size:18px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .badge{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.15);font-size:12px;color:var(--muted);background:rgba(255,255,255,.03)}
+    section{margin:26px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow)}
+    .card h3{margin:0 0 4px}
+    .muted{color:var(--muted)}
+    ul{margin:12px 0 0 18px}
+    li{margin:6px 0}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price-card{background:linear-gradient(180deg, rgba(94,234,212,.08), rgba(96,165,250,.06)); border:1px solid rgba(94,234,212,.25); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); position:relative}
+    .price{font-size:28px;font-weight:800;margin:14px 0}
+    .old{font-size:14px;text-decoration:line-through;opacity:.6}
+    .ribbon{position:absolute;top:18px;right:-8px; background:linear-gradient(135deg, var(--accent2), var(--accent)); color:#0b1020; padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800; box-shadow:var(--shadow)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .cta .btn{flex:1;justify-content:center}
+    .testi{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    blockquote{margin:0;padding:18px;border-radius:16px;background:rgba(255,255,255,.04); border:1px dashed rgba(255,255,255,.12)}
+    footer{margin:36px 0 14px;color:var(--muted);font-size:13px}
+    .disclaimer{border:1px solid rgba(255,255,255,.12);padding:14px;border-radius:12px;background:rgba(255,255,255,.03)}
+    .tiny{font-size:12px;color:var(--muted)}
+    .stack{display:grid;gap:8px}
+    .center{text-align:center}
+    @media (max-width:960px){
+      .cards,.pricing,.testi{grid-template-columns:1fr}
+      .hero h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3l2.6 5.3L20 9l-4 3.9.9 5.6L12 16.8 7.1 18.5 8 12.9 4 9l5.4-.7L12 3z" fill="white" />
+          </svg>
+        </div>
+        <h1>Digital Merdeka <span class="muted">VIP</span></h1>
+      </div>
+      <div class="cta-top">
+        <a class="btn btn-primary" id="cta-top-wa" href="#" target="_blank" rel="noopener">Daftar via WhatsApp</a>
+        <a class="btn" id="cta-top-form" href="#form" rel="noopener">Isi Form Pendaftaran</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2>Gabung Digital Merdeka VIP 🚀 — Trading lebih terarah dengan sinyal, materi, dan bimbingan langsung.</h2>
+      <p>Belajar bareng komunitas trader aktif. Dapetin sinyal premium, modul & e-book, sampai full edukasi dengan bimbingan. Cocok buat yang serius pengen naik level.</p>
+      <div class="badges">
+        <span class="badge">≥30 sinyal per hari (±≥900/bulan)</span>
+        <span class="badge">Modul & E-Book</span>
+        <span class="badge">Bimbingan Langsung</span>
+        <span class="badge">Komunitas VIP</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-primary" id="cta-hero-wa" href="#" target="_blank" rel="noopener">Daftar via WhatsApp</a>
+        <a class="btn" href="#pricing">Lihat Paket</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="cards">
+        <div class="card">
+          <h3>Kenapa Digital Merdeka VIP?</h3>
+          <p class="muted">Fokus ke hal yang berdampak: eksekusi dan manajemen risiko.</p>
+          <ul>
+            <li>Sinyal premium dengan entry–TP–SL dan pengingat manajemen risiko</li>
+            <li>Materi step-by-step untuk memperkuat dasar</li>
+            <li>Diskusi & mentoring langsung di grup VIP</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Untuk Siapa?</h3>
+          <p class="muted">Pemula sampai intermediate yang pengen konsisten.</p>
+          <ul>
+            <li>Butuh panduan jelas dan komunitas yang supportif</li>
+            <li>Mau upgrade disiplin & psikologi trading</li>
+            <li>Ingin punya struktur belajar yang rapi</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Yang Kamu Dapat</h3>
+          <ul>
+            <li>Sinyal harian (LONG/SHORT) lengkap dengan leverage & SL/TP</li>
+            <li>Modul & E-Book praktikal</li>
+            <li>Bimbingan langsung + Q&A</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>💰 Paket VIP (1 Bulan)</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <div class="ribbon">Paling Hemat</div>
+          <h3>Paket 1</h3>
+          <p class="muted">Akses sinyal premium</p>
+          <div class="price">Rp100.000</div>
+          <div class="cta">
+            <a class="btn btn-primary" data-paket="Paket 1" href="#" target="_blank" rel="noopener">Daftar via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <h3>Paket 2</h3>
+          <p class="muted">Sinyal + Modul & E-Book</p>
+          <div class="price">Rp250.000 <span class="tiny">/ member lama Rp200.000</span></div>
+          <div class="cta">
+            <a class="btn btn-primary" data-paket="Paket 2" href="#" target="_blank" rel="noopener">Daftar via WhatsApp</a>
+            <a class="btn" href="#form" rel="noopener">Isi Form</a>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <div class="ribbon">Paling Lengkap</div>
+          <h3>Paket 3</h3>
+          <p class="muted">Full edukasi + bimbingan</p>
+          <div class="price">Rp350.000 <span class="tiny">/ member lama Rp300.000</span></div>
+          <div class="cta">
+            <a class="btn btn-primary" data-paket="Paket 3" href="#" target="_blank" rel="noopener">Daftar via WhatsApp</a>
+            <a class="btn" href="#form" rel="noopener">Isi Form</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>💬 Testimoni</h2>
+      <div class="testi">
+        <blockquote>
+          “Sejak join VIP, lebih paham cara atur risiko & disiplin. Hasil trading makin stabil.” <br><span class="tiny">— Member A</span>
+        </blockquote>
+        <blockquote>
+          “Modulnya gampang dipahami, bimbingannya bikin lebih pede ambil posisi.” <br><span class="tiny">— Member B</span>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="form">
+      <h2>📝 Form Pendaftaran</h2>
+      <p class="muted">Kamu bisa juga isi form ini. Setelah submit, admin akan follow-up via WhatsApp.</p>
+      <div class="card">
+        <!--
+          GANTI action di bawah ini dengan link Google Form Anda saat sudah dibuat.
+          Cara cepat:
+          - Buat Google Form (Nama, Nomor WhatsApp, Pilih Paket)
+          - Klik "Send" > icon link > salin URL > taruh sebagai href tombol di bawah,
+            atau gunakan "Get pre-filled link" jika ingin template jawaban.
+        -->
+        <div class="stack">
+          <a class="btn btn-primary" id="form-link" href="https://forms.gle/" target="_blank" rel="noopener">Buka Google Form</a>
+          <span class="tiny">Tip: setelah punya link Form, ganti href tombol ini jadi URL Form kamu.</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="disclaimer">
+        ⚠️ Trading mengandung risiko. Hasil tiap orang bisa berbeda. Digital Merdeka VIP bukan jaminan profit instan, melainkan wadah belajar & berkembang bersama. DYOR & kelola risiko dengan bijak.
+      </div>
+      <p class="center tiny">© <span id="year"></span> Digital Merdeka VIP · All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Build WhatsApp links with prefilled message + preserve UTM if present
+    const adminNumber = "6285823712301"; // from user: 085823712301
+    const urlParams = new URLSearchParams(window.location.search);
+    const utm = [];
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(k=>{
+      if(urlParams.get(k)) utm.push(k+': '+urlParams.get(k));
+    });
+    const utmNote = utm.length ? `%0A%0ARef:%20${encodeURIComponent(utm.join(' | '))}` : '';
+
+    function waLink(paket){
+      const msg = `Halo admin, saya mau daftar Digital Merdeka VIP%0A%0APaket: ${encodeURIComponent(paket)}%0A`;
+      return `https://wa.me/${adminNumber}?text=${msg}${utmNote}`;
+    }
+
+    // Top CTAs
+    document.getElementById('cta-top-wa').href = waLink('Belum memilih (dari header)');
+    document.getElementById('cta-hero-wa').href = waLink('Belum memilih (dari hero)');
+
+    // Pricing buttons
+    document.querySelectorAll('[data-paket]').forEach(btn=>{
+      const paket = btn.getAttribute('data-paket');
+      btn.href = waLink(paket);
+    });
+  </script>
+</body>
+</html>
